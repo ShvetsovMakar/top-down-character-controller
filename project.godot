@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="top-down-character-controller"
-run/main_scene="res://scenes/level.tscn"
+run/main_scene="res://scenes/world.tscn"
 config/features=PackedStringArray("4.8", "Forward Plus")
 
 [display]
